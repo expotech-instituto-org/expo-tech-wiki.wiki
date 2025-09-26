@@ -22,23 +22,20 @@ Não avalia. Gerencia perfis (cadastrar, editar, excluir). Controla feiras (abri
   * Avaliar projetos com acesso rápido à página de avaliação.
   * Listar projetos, ver descrições e integrantes, pesquisar, filtrar (tag, avaliação), favoritar.
 
-* **Professor Tech / Avaliador**:
+## Avaliador
 
   * Avaliar projetos.
   * Ver resultados, médias e avaliações rapidamente.
   * Consultar avaliações e comentários de grupos.
-
-* **Comum / Gestor / Professor (não Tech)**:
-
   * Avaliar projetos com peso diferente (baixo, médio ou baixo).
 
-* **Expositor**:
+## Expositor
 
   * Vincular perfil ao projeto.
   * Ver avaliações e comentários recebidos.
   * Editar informações do próprio projeto.
 
-* **Administrador da plataforma**:
+## Administrador da plataforma
 
   * Cadastrar perfis antecipadamente.
   * Gerenciar listas de pessoas (criar, editar, excluir).
