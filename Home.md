@@ -11,7 +11,7 @@ Aqui você encontrará informações como:
 - Requisitos e escopo do projeto
 - Evolução das funcionalidades ao longo do tempo
 - Regras de negócio
-- Decisões técnicas importantes tomadas ao longo do desenvolvimento
+- [Decisões técnicas importantes tomadas ao longo do desenvolvimento](https://github.com/expotech-instituto-org/expo-tech-wiki/wiki/Decis%C3%B5es-T%C3%A9cnicas)
 - Referências e materias úteis
 
 ## FAQs
