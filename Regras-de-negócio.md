@@ -13,7 +13,9 @@ Avalia projetos com peso alto. Tem acesso a resultados, médias e comentários. 
 ### Administrador da plataforma
 Não avalia. Gerencia perfis (cadastrar, editar, excluir). Controla feiras (abrir/fechar para avaliação). Gerencia projetos (cadastrar, editar, excluir). Pode ver todas as avaliações, remover comentários e ter visão geral dos grupos. Exemplo: aluno responsável pelo projeto Expotech
 
-## Histórias de usuário agrupadas
+***
+
+## Histórias de usuário
 
 ### Visitante
 
