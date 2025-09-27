@@ -28,7 +28,7 @@ Pode ver todas as avaliações, remover comentários e ter visão geral dos grup
 ***
 
 # Histórias de usuário
-_Pontuado com um X as histórias não aplicadas na V1_
+_As histórias que estão pontuadas X não tiverem as funcionalidades desenvolvidas_
 
 ## Visitante
 
