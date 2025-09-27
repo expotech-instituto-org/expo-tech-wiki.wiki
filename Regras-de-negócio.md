@@ -19,29 +19,29 @@ Não avalia. Gerencia perfis (cadastrar, editar, excluir). Controla feiras (abri
 
 ### Visitante
 
-  * Cadastrar-se rapidamente ou antecipadamente.
-  * Ver mapa, descrição, datas da feira e edições passadas.
-  * Avaliar projetos com acesso rápido à página de avaliação.
-  * Listar projetos, ver descrições e integrantes, pesquisar, filtrar (tag, avaliação), favoritar.
+  * Como avaliador gostaria de *cadastrar-me rapidamente e/ou antecipadamente*;
+  * Como avaliador gostaria de *ver o mapa e informações da feira*;
+  * Como avaliador gostaria de *ver as informações e projetos de feiras passadas*;
+  * Como avaliador gostaria de *avaliar projetos com acesso rápido e fácil à página de avaliação*;
+  * Como avaliador gostaria de *listar projetos, ver descrições e integrantes, pesquisar, filtrar (tag, avaliação), favoritar*.
 
 ### Avaliador
 
-  * Avaliar projetos.
-  * Ver resultados, médias e avaliações rapidamente.
-  * Consultar avaliações e comentários de grupos.
-  * Avaliar projetos com peso diferente (baixo, médio ou baixo).
+  * Como avaliador gostaria de *avaliar projetos*;
+  * Como avaliador gostaria de *ver resultados, médias e avaliações rapidamente*;
+  * Como avaliador gostaria de *consultar avaliações e comentários de grupos*;
+  * Como avaliador gostaria de *avaliar os projetos com um peso maior*.
 
 ### Expositor
 
-  * Vincular perfil ao projeto.
-  * Ver avaliações e comentários recebidos.
-  * Editar informações do próprio projeto.
+  * Como expositor gostaria de *ter meu perfil vincular perfil ao projeto*;
+  * Como expositor gostaria de *ver avaliações e comentários recebidos*;
+  * Como expositor gostaria de *editar as informações do meu próprio projeto*.
 
 ### Administrador da plataforma
 
-  * Cadastrar perfis antecipadamente.
-  * Gerenciar listas de pessoas (criar, editar, excluir).
-  * Abrir/fechar feira para avaliação.
-  * Remover comentários de avaliações.
-  * Ver avaliações de grupos (individual ou geral).
-  * Gerenciar projetos (cadastrar, editar, excluir).
+  * Como administrador da plataforma gostaria de *cadastrar perfis antecipadamente*;
+  * Como administrador da plataforma gostaria de *gerenciar os dados da plataforma (criar, editar, excluir)*;
+  * Como administrador da plataforma gostaria de *abrir/fechar feiras para avaliação*;
+  * Como administrador da plataforma gostaria de *remover comentários de avaliações*;
+  * Como administrador da plataforma gostaria de *ver avaliações de grupos (individual ou geral)*.
