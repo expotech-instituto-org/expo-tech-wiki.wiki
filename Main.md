@@ -1,8 +1,8 @@
-# Projeto Expo Tech
-Bem-vindo à documentação oficial do projeto Expo Tech!
+# Projeto ExpoTech
+Bem-vindo à documentação oficial do projeto ExpoTech!
 
 ## Visão geral
-O projeto ExpoTech é, de forma resumida, o sistema criado para dar suporte aos visitantes, expositores e avaliadores em relação à feira dos projetos Interdisciplinares e TCCs da academia Tech do Instituo J&F.
+O projeto ExpoTech é, de forma resumida, o sistema criado para dar suporte aos visitantes, expositores e avaliadores à feira dos projetos Interdisciplinares e TCCs da academia Tech do Instituto J&F.
 
 A primeira versão desse projeto foi desenvolvida em 2024, pela primeira turma formada no na escola Tech, porém está sendo todo redesenhado em 2025, a fim de resolver questões observadas no ano anterior. 
 
