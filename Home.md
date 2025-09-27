@@ -14,5 +14,4 @@ A primeira versão desse projeto foi desenvolvida em 2024, pela primeira turma f
 - Referências e materiais úteis
 
 ## FAQs
-> **O que é o site da Expo Tech?**
-> O site da Expo Tech é a aplicação web responsável por informar visitantes, disponibilizar a ferramenta de avaliação dos projetos e realizar integração com expositores para fornecer dados obtidos durante as visitas aos seus stands.
+> **O que é o site da Expo Tech?**: O site da Expo Tech é a aplicação web responsável por informar visitantes, disponibilizar a ferramenta de avaliação dos projetos e realizar integração com expositores para fornecer dados obtidos durante as visitas aos seus stands.
