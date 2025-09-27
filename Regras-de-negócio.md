@@ -1,4 +1,4 @@
-## Regras de negócio por tipo de usuário
+## Tipos de usuário
 
 ### Visitante
 Pode se cadastrar (rápido ou antecipado). Pode avaliar projetos, mas com peso baixo. Pode visualizar informações da feira (mapa, descrição, datas, edições passadas) e projetos (listagem, descrição, integrantes, filtros, favoritos).
