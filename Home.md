@@ -10,7 +10,7 @@ A primeira versão desse projeto foi desenvolvida em 2024, pela primeira turma f
 Aqui você encontrará informações como:
 - Requisitos e escopo do projeto
 - Evolução das funcionalidades ao longo do tempo
-- Regras de negócio
+- [Regras de negócio](https://github.com/expotech-instituto-org/expo-tech-wiki/wiki/Regras-de-neg%C3%B3cio)
 - [Decisões técnicas importantes tomadas ao longo do desenvolvimento](https://github.com/expotech-instituto-org/expo-tech-wiki/wiki/Decis%C3%B5es-T%C3%A9cnicas)
 - Referências e materias úteis
 
