@@ -1,5 +1,6 @@
 # Tipos de usuário
 > No aplicativo da feira ExpoTech identificamos diferentes perfis de usuário/clientes, com necessidades diferentes. Mostrou-se então preciso categoriza-los, identificar suas necessidades e refinar as funcionalidades da aplicação baseada nisso.
+
 > Segue então o refinamento desses usuários, vale pontuar que nem todas as histórias de usuário foram desenvolvidas como funcionalidade.
 
 ## Visitante
