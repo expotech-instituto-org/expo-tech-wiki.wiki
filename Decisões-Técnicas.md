@@ -25,4 +25,16 @@ console.log('Hello World!');
   - PowerBI
 
 ### Decisões 
-<!-- Adicionar lista de docs com as decisões -->
+#### Utilização de MongoDB
+Optamos por um banco de dados não relacional orientado a documentos de esquema flexível por conta de algumas características do projeto:
+- grande tendência de alteração no modelo de dados ao longo do tempo
+- grande quantidade de entidades auxiliares (o embedding em documentos reduz a complexidade de JOINs do SQL
+
+#### Utilização de FastAPI
+Optamos por FastAPI como framework de Back-end por alguns motivos:
+- simplicidade da sintaxe
+- familiaridade dos devs com python
+- facilidade para manter em anos seguintes
+
+#### Autenticação do usuário
+
