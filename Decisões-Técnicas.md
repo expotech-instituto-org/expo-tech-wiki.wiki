@@ -37,4 +37,6 @@ Optamos por FastAPI como framework de Back-end por alguns motivos:
 - facilidade para manter em anos seguintes
 
 #### Autenticação do usuário
-
+- O login será apenas via e-mail
+- O e-mail será usado como identificação e para validar a conta
+- Usuários com cargos maiores que visitante terão suas contas criadas previamente e receberão seus acessos via e-mail
