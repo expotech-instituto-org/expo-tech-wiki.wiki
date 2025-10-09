@@ -37,6 +37,16 @@ Optamos por FastAPI como framework de Back-end por alguns motivos:
 - facilidade para manter em anos seguintes
 
 #### Autenticação do usuário
+- Cadastro
+  - E-mail
+  - Senha
+  - Idade
+  - Como conheceu a feira
+  - Qual perfil você se encaixa (Visitante, Expositor, Colaborador)
+    - Aluno pede a turma. 
+    - Colaborador pede a empresa. 
+    - Expositor não pede o projeto nessa versão, pois construirão dashboard para ver suas informações de avaliação
+
 - O login será apenas via e-mail
 - O e-mail será usado como identificação e para validar a conta
-- Usuários com cargos maiores que visitante terão suas contas criadas previamente e receberão seus acessos via e-mail
+- Usuários com cargos maiores que visitante e expositores terão suas contas criadas previamente e receberão seus acessos via e-mail
